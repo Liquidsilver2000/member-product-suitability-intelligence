@@ -1,0 +1,7 @@
+flowchart LR
+  A[Seeded synthetic members and offers] --> B[Feature pipeline and logistic model]
+  B --> C[Stratified holdout and prior baseline]
+  B --> D[Scenario suitability scores]
+  D --> E[Consent and opt-out gates]
+  E --> F[Eligibility and affordability rules]
+  F --> G[Human-review queue and downloadable results]
