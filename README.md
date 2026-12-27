@@ -23,6 +23,12 @@ See [architecture.mmd](assets/diagrams/architecture.mmd). The Streamlit app uses
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic product-suitability controls, outcome metrics, and representative offer comparisons.*
+
+![Data exploration](assets/screenshots/02_analytical_workflow.png)
+
+*Data exploration: reviews simulated product outcomes and the human-review queue.*
+
 ## Repository structure
 
 `app.py` contains the interactive UI; `src/model.py` generates, evaluates, scores, and gates offers; `tests/` covers reproducibility, safeguards, and metrics; `docs/` contains the data dictionary, technical guide, model card, and user guide.
